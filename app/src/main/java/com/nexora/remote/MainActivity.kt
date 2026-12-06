@@ -71,7 +71,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(18), dp(18), dp(18), dp(30))
         }
-        scroll.addView(page, ScrollView.LayoutParams(-1, -2))
+        scroll.addView(page, android.view.ViewGroup.LayoutParams(-1, -2))
         setContentView(scroll)
 
         val header = LinearLayout(this).apply {
